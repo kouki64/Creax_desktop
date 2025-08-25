@@ -1,0 +1,16 @@
+{
+  "name": "creax",
+  "version": "1.0.0",
+  "description": "クライアントとクリエーターを繋ぐ音楽制作マッチングサービス",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^24.3.0",
+    "typescript": "^5.9.2"
+  }
+}
